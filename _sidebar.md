@@ -1,4 +1,4 @@
-* [HOME](https://github.com/DOLO520/git-tutorial/wiki)
+* [HOME](https://github.com/DOLO520)
 * 侧边栏1
 * 侧边栏2
 * 侧边栏3
